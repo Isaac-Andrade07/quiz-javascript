@@ -1,12 +1,12 @@
-# 🟨 Quiz de JavaScript para Iniciantes
+# Quiz de JavaScript para Iniciantes
 
 ![Testes](https://github.com/isaac-andrade07/quiz-javascript/actions/workflows/testes.yml/badge.svg)
 
 Um quiz para testar (e aprender) o básico de JavaScript: cada pergunta tem tempo, pontuação por rapidez e uma explicação curta da resposta certa.
 
-🔗 **Jogue aqui:** https://isaac-andrade07.github.io/quiz-javascript
+**Jogue aqui:** https://isaac-andrade07.github.io/quiz-javascript
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - **21 perguntas** em 4 temas: Básico, Arrays e objetos, Funções e Assíncrono
 - Perguntas e alternativas **embaralhadas** a cada partida
@@ -18,14 +18,14 @@ Um quiz para testar (e aprender) o básico de JavaScript: cada pergunta tem temp
 - Atalhos de teclado: `1`–`4` ou `A`–`D` para responder, `Enter` para avançar
 - Layout responsivo (funciona bem no celular)
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - HTML, CSS e **JavaScript puro** (ES Modules), sem frameworks
 - Testes com o **test runner nativo do Node.js** (`node:test`)
 - **GitHub Actions** rodando os testes a cada push
 - **GitHub Pages** para hospedagem
 
-## 🧱 Organização do código
+## Organização do código
 
 ```
 ├── index.html
@@ -53,7 +53,7 @@ npx serve .          # ou: python -m http.server
 npm test
 ```
 
-## ➕ Como adicionar perguntas
+## Como adicionar perguntas
 
 Inclua um objeto em `js/perguntas.js`:
 
@@ -70,7 +70,7 @@ Inclua um objeto em `js/perguntas.js`:
 
 Os testes verificam automaticamente se toda pergunta nova é válida.
 
-## 👨‍💻 Autor
+## Autor
 
 **Isaac Andrade**, estudante de Análise e Desenvolvimento de Sistemas.
 [LinkedIn](https://www.linkedin.com/in/isaac-raphael-oliveira-andrade-784928313) · [GitHub](https://github.com/isaac-andrade07)
